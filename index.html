@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tony + Co Catering — Jacksonville, FL</title>
+  <meta name="description" content="Jacksonville catering for weddings, corporate events, and private parties. Full‑service caterer offering buffets, plated dinners, hors d'oeuvres, and custom menus across Jacksonville & surrounding areas.">
+  <meta name="theme-color" content="#216C7D">
+  <link rel="icon" href="assets/img/favicon.ico?v=6">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png?v=6">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=6">
+  <link rel="manifest" href="assets/img/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              teal: '#216C7D',
+              tealDark: '#1A6676',
+              gold: '#D4AF37',
+              black: '#000000',
+              ivory: '#F8FAFC'
+            }
+          },
+          fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    .container-narrow { max-width: 1100px; }
+    /* Link underline: teal -> gold */
+    .link-accent { position: relative; color: #fff; }
+    .link-accent::after {
+      content: '';
+      position: absolute; left: 0; bottom: -2px; height: 2px; width: 100%;
+      background: linear-gradient(90deg, #216C7D, #D4AF37);
+      transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
+    }
+    .link-accent:hover::after { transform: scaleX(1); }
+    /* Section helpers */
+    .section-teal { background-color: #216C7D; color: #F8FAFC; }
+    .section-black { background-color: #000000; color: #F8FAFC; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "additionalType": "https://schema.org/Caterer",
+    "name": "Tony + Co Catering",
+    "url": "https://www.tonyandcocatering.com/",
+    "telephone": "+1-904-868-6451",
+    "areaServed": {
+      "@type": "City",
+      "name": "Jacksonville"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Jacksonville",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://www.facebook.com/tonyandcocatering/"
+    ],
+    "servesCuisine": ["American", "Southern", "Barbecue", "Buffet"],
+    "priceRange": "$$",
+    "knowsAbout": [
+      "Jacksonville catering",
+      "wedding catering Jacksonville",
+      "corporate catering Jacksonville",
+      "party catering Jacksonville",
+      "buffet catering",
+      "plated dinner catering"
+    ],
+    "areaServed": [
+      {"@type":"City","name":"Jacksonville"},
+      {"@type":"AdministrativeArea","name":"Duval County"},
+      {"@type":"City","name":"Jacksonville Beach"},
+      {"@type":"City","name":"Atlantic Beach"},
+      {"@type":"City","name":"Ponte Vedra Beach"},
+      {"@type":"City","name":"Orange Park"}
+    ],
+    "image": ["assets/img/hero.jpg"],
+    "description": "Jacksonville catering for weddings, parties, and corporate events. Full‑service buffet and plated options with friendly staff."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"How far in advance should we book?","acceptedAnswer":{"@type":"Answer","text":"Peak dates book 4–6 months out in Jacksonville. Contact us early to check availability."}},
+      {"@type":"Question","name":"Do you offer tastings?","acceptedAnswer":{"@type":"Answer","text":"Yes—wedding and large‑event tastings are available by appointment."}},
+      {"@type":"Question","name":"Can you handle dietary needs?","acceptedAnswer":{"@type":"Answer","text":"We can accommodate vegetarian, vegan, and gluten‑friendly options upon request."}},
+      {"@type":"Question","name":"Do you service venues around Jacksonville?","acceptedAnswer":{"@type":"Answer","text":"Yes—we cater across Jacksonville, the Beaches, St. Johns/Orange Park, and nearby venues."}}
+    ]
+  }
+  </script>
+</head>
+<body class="antialiased text-brand-ivory">
+  <!-- Header (black) -->
+  <header class="sticky top-0 z-50 bg-brand-black/95 border-b border-white/10">
+    <div class="mx-auto container-narrow px-4">
+      <div class="flex items-center justify-between py-3">
+        <a href="/index.html" class="inline-flex items-center gap-3" aria-label="Tony + Co Catering">
+          <img src="assets/img/logo.png" class="h-10 w-10 rounded-full border border-white/20" alt="Logo">
+          <span class="font-extrabold tracking-tight text-white">Tony + Co Catering</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-brand-ivory/90">
+          <a class="link-accent" href="/about.html">About</a>
+          <a class="link-accent" href="/services.html">Services</a>
+          <a class="link-accent" href="/gallery-1.html">Gallery</a>
+          <a class="link-accent" href="/booking.html">Booking</a>
+          <a class="link-accent" href="/contact.html">Contact</a>
+          <a href="/booking.html" class="ml-2 inline-flex items-center rounded-xl bg-brand-gold text-black px-4 py-2 hover:opacity-90 transition">Book</a>
+        </nav>
+        <button id="navToggle" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/20 text-white" aria-label="Open Menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 bg-brand-black/95">
+      <div class="mx-auto container-narrow px-4 py-3 flex flex-col gap-2 text-base text-brand-ivory">
+        <a href="/about.html" class="py-2">About</a>
+        <a href="/services.html" class="py-2">Services</a>
+        <a href="/gallery-1.html" class="py-2">Gallery</a>
+        <a href="/booking.html" class="py-2">Booking</a>
+        <a href="/contact.html" class="py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4">
+        <div class="grid md:grid-cols-2 gap-10 items-center py-16 md:py-24">
+          <div>
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight text-white">
+              Full‑service catering with <span class="text-brand-gold">heart & flavor</span>.
+            </h1>
+            <p class="mt-5 text-brand-ivory/95 text-lg">Weddings, celebrations, and family gatherings across Jacksonville since 2018.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="/booking.html" class="inline-flex items-center rounded-xl bg-brand-gold text-black px-5 py-3 font-semibold hover:opacity-90 transition">Book My Date</a>
+              <a href="/gallery-1.html" class="inline-flex items-center rounded-xl border border-white/20 px-5 py-3 font-semibold hover:bg-white/5 transition text-white">See Our Work</a>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-[16/10] rounded-2xl bg-black/20 border border-black/20 shadow-soft overflow-hidden">
+              <img src="assets/img/hero.jpg" alt="Hero placeholder" class="h-full w-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video (BLACK) -->
+    <section class="section-black">
+      <div class="mx-auto container-narrow px-4 py-12 md:py-16">
+        <div class="grid lg:grid-cols-2 gap-8 items-start">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white">See our Jacksonville catering displays</h2>
+            <p class="mt-3 text-brand-ivory/90">Here's a quick look at our <strong>Jacksonville catering</strong> setups—buffet lines, grazing/charcuterie tables, and chef‑attended stations. We handle <strong>wedding catering in Jacksonville</strong>, <strong>corporate catering</strong>, and private parties with on‑site setup, staffing, and cleanup.</p>
+            <ul class="mt-4 space-y-2 text-brand-ivory/90">
+              <li>• Buffet, plated, family‑style, and hors d'oeuvres service</li>
+              <li>• Weddings, corporate events, showers, birthdays, and holiday parties</li>
+              <li>• Custom menus tailored to guest count, venue, and dietary preferences</li>
+            </ul>
+            <div class="mt-6 flex gap-3">
+              <a href="/services.html" class="inline-flex items-center rounded-xl bg-brand-gold text-black px-4 py-2 font-semibold hover:opacity-90">Explore services</a>
+              <a href="/gallery-1.html" class="link-accent">View more photos</a>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4 shadow-soft w-full max-w-lg mx-auto">
+            <div class="aspect-video w-full">
+              <video controls playsinline preload="metadata" poster="assets/img/video-poster.jpg" class="w-full h-full rounded-xl object-cover" title="Jacksonville catering buffet and display video" aria-label="Jacksonville catering buffet and display video">
+                <source src="assets/video/feature.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p class="mt-3 text-sm text-brand-ivory/70">Video: sample buffet & event setup by Tony + Co Catering in Jacksonville, FL.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services (TEAL) -->
+    <section class="section-teal" id="services">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white">What we cater</h2>
+          <p class="mt-3 text-brand-ivory/90">From elegant weddings to backyard celebrations, we've got you covered.</p>
+        </div>
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="rounded-2xl border border-black/20 bg-black/10 p-6 shadow-soft">
+            <h3 class="text-xl font-bold text-white">Weddings & Events</h3>
+            <p class="mt-2 text-brand-ivory/85">Reception buffets, cocktail hours, and plated dinners.</p>
+          </article>
+          <article class="rounded-2xl border border-black/20 bg-black/10 p-6 shadow-soft">
+            <h3 class="text-xl font-bold text-white">Parties & Celebrations</h3>
+            <p class="mt-2 text-brand-ivory/85">Birthdays, showers, office parties—menus to match the moment.</p>
+          </article>
+          <article class="rounded-2xl border border-black/20 bg-black/10 p-6 shadow-soft">
+            <h3 class="text-xl font-bold text-white">Family Gatherings</h3>
+            <p class="mt-2 text-brand-ivory/85">Comfort favorites, shareable sides, and desserts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & SEO (BLACK) -->
+    <section class="section-black">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <div class="grid md:grid-cols-2 gap-10 items-start">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white">About Tony + Co Catering</h2>
+            <p class="mt-4 text-brand-ivory/90">Tony + Co is a family‑owned <strong>Jacksonville catering</strong> company specializing in <strong>wedding catering</strong>, <strong>party catering</strong>, and <strong>corporate event catering</strong>. We prepare crowd‑pleasing menus, manage setup and service, and keep your timeline on track—so you can enjoy the day.</p>
+            <p class="mt-4 text-brand-ivory/90">Popular requests include buffet receptions, cocktail hours, carving stations, and dessert tables. We also accommodate dietary preferences and offer tastings on request.</p>
+            <div class="mt-6">
+              <a href="/services.html" class="inline-flex items-center rounded-xl bg-brand-gold text-black px-4 py-2 font-semibold hover:opacity-90">Explore Services</a>
+              <a href="/gallery-1.html" class="ml-3 link-accent">View Gallery</a>
+            </div>
+          </div>
+          <ul class="space-y-3 text-brand-ivory/90">
+            <li>• Event types: weddings, receptions, showers, birthdays, office parties, holiday events</li>
+            <li>• Menu styles: buffet, plated dinner, family‑style, heavy hors d'oeuvres</li>
+            <li>• Services: setup, staffing, chafing dishes, cleanup</li>
+            <li>• Coverage: Jacksonville & surrounding areas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Areas & Keywords (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">Catering in Jacksonville, FL</h2>
+        <p class="mt-3 text-brand-ivory/95">Looking for <strong>event catering in Jacksonville</strong>? We serve Downtown, Riverside, San Marco, Southside, Mandarin, Arlington, Northside, and the Beaches. We're a go‑to for <strong>wedding catering in Jacksonville, FL</strong> and private parties of all sizes.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="/contact.html" class="inline-flex items-center rounded-xl bg-brand-gold text-black px-4 py-2 font-semibold hover:opacity-90">Request a Quote</a>
+          <a href="/booking.html" class="link-accent">Check Availability</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Highlights (BLACK) -->
+    <section class="section-black">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">Menu highlights</h2>
+        <div class="mt-6 grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <h3 class="text-xl font-bold text-white">Wedding catering</h3>
+            <p class="mt-2 text-brand-ivory/90">Buffet or plated receptions, chef‑attended stations, late‑night bites, and dessert tables. Tastings available.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <h3 class="text-xl font-bold text-white">Corporate catering</h3>
+            <p class="mt-2 text-brand-ivory/90">Executive lunches, holiday parties, grand openings, and all‑hands meetings. On‑time delivery and setup.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <h3 class="text-xl font-bold text-white">Social & private events</h3>
+            <p class="mt-2 text-brand-ivory/90">Birthdays, showers, anniversaries, celebrations of life, and backyard gatherings. Custom menus on request.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">Catering FAQs</h2>
+        <div class="mt-6 grid md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="font-bold text-white">How far in advance should we book?</h3>
+            <p class="text-brand-ivory/90 mt-2">Peak dates book 4–6 months out in Jacksonville. Contact us early to check availability.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-white">Do you offer tastings?</h3>
+            <p class="text-brand-ivory/90 mt-2">Yes—wedding and large‑event tastings are available by appointment.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-white">Can you handle dietary needs?</h3>
+            <p class="text-brand-ivory/90 mt-2">We can accommodate vegetarian, vegan, and gluten‑friendly options upon request.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-white">Do you service venues around Jacksonville?</h3>
+            <p class="text-brand-ivory/90 mt-2">Yes—we cater across Jacksonville, the Beaches, St. Johns/Orange Park, and nearby venues.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4 text-center py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">Planning an event?</h2>
+        <p class="mt-3 text-brand-ivory/90">Check your date and get a quick quote.</p>
+        <a href="/booking.html" class="mt-6 inline-flex items-center rounded-xl bg-brand-gold text-black px-5 py-3 font-semibold hover:opacity-90">Book My Date</a>
+      </div>
+    </section>
+  </main>
+  <!-- Footer (black) -->
+  <footer class="border-t border-white/10 bg-brand-black">
+    <div class="mx-auto container-narrow px-4 py-10 text-sm text-brand-ivory/90 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="year"></span> Tony + Co Catering. Jacksonville, FL.</p>
+      <div class="flex items-center gap-4">
+        <a href="mailto:tonycocatering@gmail.com" class="link-accent">Email</a>
+        <a href="tel:+19048686451" class="link-accent">Call</a>
+        <a href="https://www.facebook.com/tonyandcocatering/" class="link-accent" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" class="link-accent" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+
+</body>
+</html>

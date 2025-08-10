@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services — Tony + Co Catering</title>
+  <meta name="description" content="Jacksonville catering services for weddings, corporate events, and private parties. Buffets, plated dinners, stations, hors d'oeuvres, and custom menus across Jacksonville & nearby areas.">
+  <meta name="theme-color" content="#216C7D">
+  <link rel="icon" href="assets/img/favicon.ico?v=6">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png?v=6">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=6">
+  <link rel="manifest" href="assets/img/site.webmanifest">
+</head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "name": "Tony + Co Catering Services",
+  "itemListElement": [
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Wedding catering","areaServed":"Jacksonville, FL"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Corporate catering","areaServed":"Jacksonville, FL"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Party & private event catering","areaServed":"Jacksonville, FL"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Buffet & chef stations","areaServed":"Jacksonville, FL"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Plated & family‑style service","areaServed":"Jacksonville, FL"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hors d'oeuvres & grazing tables","areaServed":"Jacksonville, FL"}}
+  ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              teal: '#216C7D',
+              tealDark: '#1A6676',
+              gold: '#D4AF37',
+              black: '#000000',
+              ivory: '#F8FAFC'
+            }
+          },
+          fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    .container-narrow { max-width: 1100px; }
+    /* Link underline: teal -> gold */
+    .link-accent { position: relative; color: #fff; }
+    .link-accent::after {
+      content: '';
+      position: absolute; left: 0; bottom: -2px; height: 2px; width: 100%;
+      background: linear-gradient(90deg, #216C7D, #D4AF37);
+      transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
+    }
+    .link-accent:hover::after { transform: scaleX(1); }
+    /* Section helpers */
+    .section-teal { background-color: #216C7D; color: #F8FAFC; }
+    .section-black { background-color: #000000; color: #F8FAFC; }
+  </style>
+
+</head>
+<body class="antialiased text-brand-ivory">
+  <!-- Header (black) -->
+  <header class="sticky top-0 z-50 bg-brand-black/95 border-b border-white/10">
+    <div class="mx-auto container-narrow px-4">
+      <div class="flex items-center justify-between py-3">
+        <a href="index.html" class="inline-flex items-center gap-3" aria-label="Tony + Co Catering">
+          <img src="assets/img/logo.png" class="h-10 w-10 rounded-full border border-white/20" alt="Logo">
+          <span class="font-extrabold tracking-tight text-white">Tony + Co Catering</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-brand-ivory/90">
+          <a class="link-accent" href="about.html">About</a>
+          <a class="link-accent" href="services.html">Services</a>
+          <a class="link-accent" href="gallery-1.html">Gallery</a>
+          <a class="link-accent" href="booking.html">Booking</a>
+          <a class="link-accent" href="contact.html">Contact</a>
+          <a href="booking.html" class="ml-2 inline-flex items-center rounded-xl bg-brand-gold text-black px-4 py-2 hover:opacity-90 transition">Book</a>
+        </nav>
+        <button id="navToggle" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/20 text-white" aria-label="Open Menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 bg-brand-black/95">
+      <div class="mx-auto container-narrow px-4 py-3 flex flex-col gap-2 text-base text-brand-ivory">
+        <a href="about.html" class="py-2">About</a>
+        <a href="services.html" class="py-2">Services</a>
+        <a href="gallery-1.html" class="py-2">Gallery</a>
+        <a href="booking.html" class="py-2">Booking</a>
+        <a href="contact.html" class="py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Intro (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white">Catering services in Jacksonville, FL</h1>
+        <p class="mt-5 text-lg text-brand-ivory/90">Full‑service <strong>Jacksonville catering</strong> for weddings, corporate events, and private parties. Choose buffet, plated, family‑style, or stations—then we handle setup, staffing, and cleanup so you can enjoy your event.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="booking.html" class="inline-flex items-center rounded-xl bg-brand-gold text-black px-5 py-3 font-semibold hover:opacity-90">Check availability</a>
+          <a href="gallery-1.html" class="link-accent">See photos of our work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services (BLACK) -->
+    <section class="section-black">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">What we cater</h2>
+        <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Weddings -->
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h3 class="text-xl font-bold text-white">Wedding catering</h3>
+            <p class="mt-2 text-brand-ivory/90">Ceremonies, cocktail hours, and receptions. Buffet or plated dinner with late‑night bites and dessert options.</p>
+            <ul class="mt-3 text-brand-ivory/85 space-y-1 text-sm">
+              <li>• Best for: receptions 50–250+</li>
+              <li>• Includes: menu planning, timeline coordination, staff, chafers</li>
+            </ul>
+          </article>
+          <!-- Corporate -->
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h3 class="text-xl font-bold text-white">Corporate catering</h3>
+            <p class="mt-2 text-brand-ivory/90">Executive lunches, grand openings, trainings, holiday parties, and all‑hands meetings. On‑time delivery and setup.</p>
+            <ul class="mt-3 text-brand-ivory/85 space-y-1 text-sm">
+              <li>• Best for: offices, venues, conferences</li>
+              <li>• Includes: labeled menus, utensils, setup & breakdown</li>
+            </ul>
+          </article>
+          <!-- Social / Private -->
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h3 class="text-xl font-bold text-white">Parties & private events</h3>
+            <p class="mt-2 text-brand-ivory/90">Birthdays, showers, celebrations of life, anniversaries, and backyard gatherings. Comfort menus that please a crowd.</p>
+            <ul class="mt-3 text-brand-ivory/85 space-y-1 text-sm">
+              <li>• Best for: 25–150 guests</li>
+              <li>• Includes: menu guidance, delivery or full‑service</li>
+            </ul>
+          </article>
+          <!-- Buffet & Stations -->
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h3 class="text-xl font-bold text-white">Buffet & chef stations</h3>
+            <p class="mt-2 text-brand-ivory/90">Flexible, fast service with carving, pasta, taco, or slider stations. Great for mixed schedules and casual flow.</p>
+            <ul class="mt-3 text-brand-ivory/85 space-y-1 text-sm">
+              <li>• Best for: open‑house events, receptions</li>
+              <li>• Includes: attendants, serving equipment, signage</li>
+            </ul>
+          </article>
+          <!-- Plated / Family Style -->
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h3 class="text-xl font-bold text-white">Plated & family‑style</h3>
+            <p class="mt-2 text-brand-ivory/90">Elevated dining with synchronized courses or shared platters for a communal experience.</p>
+            <ul class="mt-3 text-brand-ivory/85 space-y-1 text-sm">
+              <li>• Best for: formal dinners</li>
+              <li>• Includes: staffing, course timing, tabletop service</li>
+            </ul>
+          </article>
+          <!-- Hors d'oeuvres -->
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-6">
+            <h3 class="text-xl font-bold text-white">Hors d'oeuvres & grazing</h3>
+            <p class="mt-2 text-brand-ivory/90">Passed bites, charcuterie, and grazing tables for cocktail hours, networking, and receptions.</p>
+            <ul class="mt-3 text-brand-ivory/85 space-y-1 text-sm">
+              <li>• Best for: mixers, showers, open houses</li>
+              <li>• Includes: setup, display styling, replenishment</li>
+            </ul>
+          </article>
+        </div>
+        <div class="mt-8">
+          <a href="gallery-1.html" class="inline-flex items-center rounded-xl border border-white/20 px-4 py-2 font-semibold hover:bg-white/5 text-white">See images of services provided</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Packages (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">Sample packages</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-black/20 bg-black/10 p-6">
+            <h3 class="text-xl font-bold text-white">Classic Buffet</h3>
+            <p class="mt-2 text-brand-ivory/90">Two entrées • two sides • salad • rolls • iced tea/lemonade.</p>
+            <p class="text-sm text-brand-ivory/80 mt-2">Popular for weddings & large family events.</p>
+          </div>
+          <div class="rounded-2xl border border-black/20 bg-black/10 p-6">
+            <h3 class="text-xl font-bold text-white">Chef Stations</h3>
+            <p class="mt-2 text-brand-ivory/90">Choice of carving, pasta, or taco station with sides and salads.</p>
+            <p class="text-sm text-brand-ivory/80 mt-2">Great for receptions and open‑house formats.</p>
+          </div>
+          <div class="rounded-2xl border border-black/20 bg-black/10 p-6">
+            <h3 class="text-xl font-bold text-white">Plated Dinner</h3>
+            <p class="mt-2 text-brand-ivory/90">Starter • main • side • dessert with coordinated course timing.</p>
+            <p class="text-sm text-brand-ivory/80 mt-2">Best for formal venues and milestone events.</p>
+          </div>
+        </div>
+        <p class="mt-6 text-brand-ivory/85 text-sm">Note: Packages are examples. We'll customize to your guest count, venue, and dietary needs.</p>
+      </div>
+    </section>
+
+    <!-- How It Works (BLACK) -->
+    <section class="section-black">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">How it works</h2>
+        <ol class="mt-6 grid md:grid-cols-3 gap-6 list-decimal list-inside text-brand-ivory/90">
+          <li><strong>Check your date.</strong> Tell us the basics—guest count, venue, vibe. We'll confirm availability and share options.</li>
+          <li><strong>Design your menu.</strong> Pick buffet, plated, family‑style, or stations. We'll note dietary preferences and logistics.</li>
+          <li><strong>We handle the rest.</strong> Setup, staffing, service, and cleanup—so you can enjoy the event.</li>
+        </ol>
+        <div class="mt-6 flex gap-3">
+          <a href="booking.html" class="inline-flex items-center rounded-xl bg-brand-gold text-black px-5 py-3 font-semibold hover:opacity-90">Request availability</a>
+          <a href="contact.html" class="link-accent">Ask a question</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Areas (TEAL) -->
+    <section class="section-teal">
+      <div class="mx-auto container-narrow px-4 py-16 md:py-24">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white">Where we cater</h2>
+        <p class="mt-3 text-brand-ivory/95">Jacksonville, Jacksonville Beach, Atlantic Beach, Ponte Vedra Beach, Orange Park, and nearby areas.</p>
+        <div class="mt-6">
+          <a href="gallery-1.html" class="link-accent">See event photos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer (black) -->
+  <footer class="border-t border-white/10 bg-brand-black">
+    <div class="mx-auto container-narrow px-4 py-10 text-sm text-brand-ivory/90 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="year"></span> Tony + Co Catering. Jacksonville, FL.</p>
+      <div class="flex items-center gap-4">
+        <a href="mailto:tonycocatering@gmail.com" class="link-accent">Email</a>
+        <a href="tel:+19048686451" class="link-accent">Call</a>
+        <a href="https://www.facebook.com/tonyandcocatering/" class="link-accent" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" class="link-accent" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+
+</body>
+</html>

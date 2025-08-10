@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  tonyco-website:
+    build: .
+    ports:
+      - "8080:80"
+    container_name: tonyco-catering-preview
+    restart: unless-stopped
+    volumes:
+      # Mount the current directory for live updates during development
+      - .:/usr/share/nginx/html:ro
+    environment:
+      - NGINX_HOST=localhost
+      - NGINX_PORT=80

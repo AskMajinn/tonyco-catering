@@ -1,0 +1,23 @@
+# GitHub Pages Deployment
+# This will create a live link at: https://yourusername.github.io/tonyco-catering
+
+# 1. Create a new repository on GitHub
+# 2. Initialize git in this folder:
+git init
+git add .
+git commit -m "Initial Tony + Co Catering website"
+
+# 3. Connect to your GitHub repo (replace with your info):
+# git remote add origin https://github.com/yourusername/tonyco-catering.git
+# git branch -M main
+# git push -u origin main
+
+# 4. Enable GitHub Pages:
+# - Go to your repo settings
+# - Scroll to "Pages" section  
+# - Source: Deploy from a branch
+# - Branch: main
+# - Folder: / (root)
+
+# Your site will be live at:
+# https://yourusername.github.io/tonyco-catering
